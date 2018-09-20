@@ -1,1 +1,1 @@
-If you have anything to fix or details to add, first file an issue on GitHub to see if it is likely to be accepted, then file a pull request with your change (one PR per issue). This is a concise and minimal wiki. 
+File a pull request with your change (one PR per issue).  
