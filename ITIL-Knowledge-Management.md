@@ -1,4 +1,3 @@
-# Objective: 
 ITIL Knowledge Management aims to gather, analyze, store and share knowledge and information within an organization. The primary purpose of this ITIL process is to improve efficiency by reducing the need to rediscover knowledge.
 * Part of: Service Transition
 * Process Owner: Knowledge Manager
